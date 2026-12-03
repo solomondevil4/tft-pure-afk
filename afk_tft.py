@@ -99,7 +99,7 @@ class TftAfkRunner:
         is_admin = is_current_process_admin()
         tft_elev = is_tft_process_elevated()
         log("=" * 62)
-        log("云顶之弈纯挂机脚本已启动（无需阵容 / OCR自动识别血量与按钮）")
+        log("云顶之弈 19.1「棱彩音乐盛典」纯挂机脚本已启动（无需阵容 / OCR自动识别）")
         log(f"目标模式: {qname} (queueId={qid}) | 日志文件: {LOG_FILE}")
         log(
             f"识别引擎: OCR={'RapidOCR已启用(免校准)' if ocr_ready else '未启用'} | "
@@ -859,7 +859,7 @@ def run_menu() -> int:
     while True:
         print()
         print("========================================================")
-        print("      云顶之弈 S19+ 纯挂机工具（OCR免校准 / 无需阵容）")
+        print("  云顶之弈 19.1 棱彩音乐盛典 纯挂机工具（OCR免校准）")
         print("========================================================")
         print("  [1] 开始纯挂机（普通匹配 1090：自动开排/接局/OCR死后退局）")
         print("  [2] 可选：打开 UI 框选校准工具（OCR已够用，仅作兜底微调）")
