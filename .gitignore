@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+afk_tft.log
+afk_templates/
+*.png
+*.jpg
+*.jpeg
+.venv/
+venv/
+.DS_Store
+Thumbs.db
